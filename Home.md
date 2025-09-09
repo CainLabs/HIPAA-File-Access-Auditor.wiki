@@ -1,7 +1,7 @@
 
 ## Welcome to the HIPAA File Access Auditor Wiki
 
-This Wiki provides detailed documentation for the `HIPAA-File-Access-Auditor` project. While the main [[repository README](https://www.google.com/search?q=https://github.com/CainLabs/HIPAA-File-Access-Auditor)](https://www.google.com/search?q=https://github.com/CainLabs/HIPAA-File-Access-Auditor) provides a summary and quick-start guide, this Wiki is intended for users who wish to perform a deeper validation of the script's functionality in a controlled lab environment.
+This Wiki provides detailed documentation for the `HIPAA-File-Access-Auditor` project. While the main [repository README](https://github.com/CainLabs/HIPAA-File-Access-Auditor) provides a summary and quick-start guide, this Wiki is intended for users who wish to perform a deeper validation of the script's functionality in a controlled lab environment.
 
 -----
 
