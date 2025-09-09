@@ -1,7 +1,7 @@
 Here is a structured test plan to ensure your script is fully functional. This requires a lab environment, which can be easily built using a couple of virtual machines.
 
 ---
-### **Phase 1: Environment Setup (Skip if you used the 'Setting Up the Test Lab Environment' page.**
+### **Phase 1: Environment Setup (Skip if you used the 'Setting Up the Test Lab Environment' page)**
 
 1.  **Active Directory:**
     * Create two security groups: `ClinicalStaff` and `Marketing`.
