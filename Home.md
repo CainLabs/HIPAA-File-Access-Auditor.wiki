@@ -7,10 +7,10 @@ This Wiki provides detailed documentation for the `HIPAA-File-Access-Auditor` pr
 
 ### **Documentation Pages**
 
-  * **[Setting Up the Test Lab Environment(https://github.com/CainLabs/HIPAA-File-Access-Auditor/wiki/Setting-Up-the-Test-Lab-Environment)]**
+  * **[Setting Up the Test Lab Environment](https://github.com/CainLabs/HIPAA-File-Access-Auditor/wiki/Setting-Up-the-Test-Lab-Environment)**
 
       * A step-by-step guide to building a complete, isolated lab with a Domain Controller, File Server, and Client machine to safely test the script.
 
-  * **[Validation and Test Cases(https://github.com/CainLabs/HIPAA-File-Access-Auditor/wiki/Validation-and-Test-Cases)]**
+  * **[Validation and Test Cases](https://github.com/CainLabs/HIPAA-File-Access-Auditor/wiki/Validation-and-Test-Cases)**
 
       * A comprehensive set of test scenarios designed to validate every feature of the script, from baseline operations to anomaly detection. Each test case includes the required user actions and the expected script output.
